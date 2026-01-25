@@ -1,2 +1,2 @@
-# Package Name
+# <project_name>
 ...

@@ -5,7 +5,7 @@ on:
     types: [published]
 
 env:
-  PACKAGE_NAME: <pypi_package_name>
+  PACKAGE_NAME: <package_name>
   MODULE_NAME: <module_name>
   PYTHON_VERSION: "3.12"
 
